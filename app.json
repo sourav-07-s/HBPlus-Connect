@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "HB Plus Portal",
+    "slug": "hbplus-auth",
+    "scheme": "hbplus",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "ios": {
+      "bundleIdentifier": "fit.hbplus.portal"
+    },
+    "android": {
+      "package": "fit.hbplus.portal"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e1055676-617b-4f7f-af2e-e98923af57ab"
+      }
+    }
+  }
+}
